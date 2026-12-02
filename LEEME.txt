@@ -1,1 +1,3 @@
-Abrir index.html. Versión con home ejecutiva, acceso al agente en header, controles compactos e identidad Moeve accesible.
+PORTAL BENCHMARK 2026
+
+Abrir index.html. El portal incluye cuatro módulos navegables: resumen, compañías, declaraciones y recursos. Las fichas están integradas en companias.html sin iframe. Los archivos descargables están en recursos/.

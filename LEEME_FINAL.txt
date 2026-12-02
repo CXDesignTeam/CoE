@@ -1,0 +1,9 @@
+PORTAL BENCHMARK DE ACCESIBILIDAD DIGITAL 2026 — VERSIÓN FINAL
+
+Abrir index.html.
+
+Módulos: Resumen · Compañías · Comparador · Metodología · Declaraciones · Recursos.
+
+Ajustes finales: cabeceras full width y sticky; navegaciones secundarias sticky con estado activo; bloque de índice eliminado de Metodología; Comparador como módulo comparativo; CTA desde Compañías; botón flotante Subir; agente privado Benchmark 2026 enlazado a Microsoft 365 Copilot.
+
+Última actualización 01/12/2026.
