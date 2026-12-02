@@ -1,0 +1,7 @@
+Revisión V5
+- Eliminado verde brillante como color de texto del índice. La tarjeta principal usa fondo #003D4D y texto #FFFFFF.
+- Layout full width en los módulos y fichas.
+- Separación entre cards y bloques aumentada a 22-24 px.
+- Comparador renombrado y situado como primer bloque del antiguo módulo Matriz.
+- Botón flotante “↑ Subir” incorporado en todos los módulos y fichas.
+- Se mantienen foco visible, skip links y paleta contrastada de la revisión WCAG AA anterior.
